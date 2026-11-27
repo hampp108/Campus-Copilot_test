@@ -1,0 +1,14 @@
+CAMPUS COPILOT BACKEND — MAC SETUP
+
+1. Open Terminal and cd into the extracted Campus_Copilot_Backend_Ready folder.
+2. python3 -m venv .venv
+3. source .venv/bin/activate
+4. pip install -r requirements.txt
+5. cp .env.example backend/.env
+6. Edit backend/.env and set GROQ_API_KEY to your secret Groq key. Never commit this file.
+7. Start from the project root: uvicorn backend.main:app --reload
+8. Open http://127.0.0.1:8000/docs
+
+First startup creates SQLite and ChromaDB, then embeds the prepared document chunks. The all-MiniLM-L6-v2 model downloads once and is cached locally.
+
+Check GET /health. ChromaDB should say connected and vector_chunks should be greater than zero.

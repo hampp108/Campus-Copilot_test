@@ -1,0 +1,2 @@
+id,username,name,branch,semester,attendance_threshold,password_hash,account_status,auth_note
+1,student1,Riya Sharma,Computer Science,5,75,,setup_required,Set a real password through the backend registration flow; never store plaintext passwords.

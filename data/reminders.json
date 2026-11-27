@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "text": "Submit SQL Query Optimization Report",
+    "remind_at": "2026-11-29T18:00:00",
+    "done": 0
+  },
+  {
+    "id": 2,
+    "user_id": 1,
+    "text": "Revise DBMS normalization",
+    "remind_at": "2026-12-07T19:00:00",
+    "done": 0
+  },
+  {
+    "id": 3,
+    "user_id": 1,
+    "text": "Prepare for DBMS examination",
+    "remind_at": "2026-12-09T17:00:00",
+    "done": 0
+  }
+]

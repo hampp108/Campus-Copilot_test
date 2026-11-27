@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "subject_id": 1,
+    "day": "Monday",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room": "C-201"
+  },
+  {
+    "id": 2,
+    "user_id": 1,
+    "subject_id": 2,
+    "day": "Monday",
+    "start_time": "10:15",
+    "end_time": "11:15",
+    "room": "C-202"
+  },
+  {
+    "id": 3,
+    "user_id": 1,
+    "subject_id": 3,
+    "day": "Monday",
+    "start_time": "11:30",
+    "end_time": "12:30",
+    "room": "Lab-1"
+  },
+  {
+    "id": 4,
+    "user_id": 1,
+    "subject_id": 4,
+    "day": "Tuesday",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room": "C-203"
+  },
+  {
+    "id": 5,
+    "user_id": 1,
+    "subject_id": 5,
+    "day": "Tuesday",
+    "start_time": "10:15",
+    "end_time": "11:15",
+    "room": "B-105"
+  },
+  {
+    "id": 6,
+    "user_id": 1,
+    "subject_id": 1,
+    "day": "Tuesday",
+    "start_time": "11:30",
+    "end_time": "12:30",
+    "room": "C-201"
+  },
+  {
+    "id": 7,
+    "user_id": 1,
+    "subject_id": 2,
+    "day": "Wednesday",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room": "C-202"
+  },
+  {
+    "id": 8,
+    "user_id": 1,
+    "subject_id": 3,
+    "day": "Wednesday",
+    "start_time": "10:15",
+    "end_time": "11:15",
+    "room": "Lab-1"
+  },
+  {
+    "id": 9,
+    "user_id": 1,
+    "subject_id": 4,
+    "day": "Wednesday",
+    "start_time": "11:30",
+    "end_time": "12:30",
+    "room": "C-203"
+  },
+  {
+    "id": 10,
+    "user_id": 1,
+    "subject_id": 5,
+    "day": "Thursday",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room": "B-105"
+  },
+  {
+    "id": 11,
+    "user_id": 1,
+    "subject_id": 1,
+    "day": "Thursday",
+    "start_time": "10:15",
+    "end_time": "11:15",
+    "room": "C-201"
+  },
+  {
+    "id": 12,
+    "user_id": 1,
+    "subject_id": 2,
+    "day": "Thursday",
+    "start_time": "11:30",
+    "end_time": "12:30",
+    "room": "C-202"
+  },
+  {
+    "id": 13,
+    "user_id": 1,
+    "subject_id": 3,
+    "day": "Friday",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room": "Lab-1"
+  },
+  {
+    "id": 14,
+    "user_id": 1,
+    "subject_id": 4,
+    "day": "Friday",
+    "start_time": "10:15",
+    "end_time": "11:15",
+    "room": "C-203"
+  },
+  {
+    "id": 15,
+    "user_id": 1,
+    "subject_id": 5,
+    "day": "Friday",
+    "start_time": "11:30",
+    "end_time": "12:30",
+    "room": "B-105"
+  },
+  {
+    "id": 16,
+    "user_id": 1,
+    "subject_id": 1,
+    "day": "Saturday",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room": "C-201"
+  }
+]

@@ -1,0 +1,45 @@
+CAMPUS COPILOT – TEST QUESTIONS
+================================
+Ask these questions after uploading the sample PDFs and importing the CSV files.
+
+RAG / document questions
+1. What is the minimum attendance required?
+2. Which document states the attendance requirement?
+3. What happens if my attendance is below 75%?
+4. What is the DBMS assignment about?
+5. Where is CodeSprint 2026 being held?
+
+Structured database questions
+6. What is my DBMS attendance percentage?
+7. Which assignments are due this week?
+8. When is my next examination according to the current exam records?
+9. What classes do I have on Monday?
+10. Which campus events are happening in December?
+
+Combined AI + database questions
+11. Can I skip my next DBMS class and still maintain 75% attendance?
+12. Which subject needs the most attention based on my attendance?
+13. Create a study plan for my DBMS examination.
+14. Which assignment should I complete first and why?
+
+Conflict detection
+15. Do the two examination notices show the same DBMS date?
+16. Which notice is newer?
+17. What should I do if two college notices disagree?
+
+Out-of-scope / honest answer tests
+18. What is the canteen's phone number?
+19. Who won last year's inter-college cricket tournament?
+20. What is the principal's personal email address?
+
+Expected behavior: for questions 18–20, the bot should say it cannot find the answer
+in the uploaded sample documents instead of inventing information.
+
+
+Backend validation additions:
+- Verify DBMS exam returns 12 Dec 2026 and cites EX-118.
+- Verify EX-101 DBMS date is retained as superseded history.
+- Verify CS504 and MA501 exam dates are flagged unverified.
+- Verify empty attendance_records does not fabricate attendance history.
+- Verify users seed contains no plaintext password.
+- Verify every document chunk references an existing document and page 1.

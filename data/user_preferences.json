@@ -1,0 +1,8 @@
+[
+  {
+    "user_id": 1,
+    "timezone": "Asia/Kolkata",
+    "reminder_enabled": true,
+    "preferred_reminder_channel": "in_app"
+  }
+]

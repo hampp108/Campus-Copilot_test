@@ -1,0 +1,4 @@
+id,user_id,type,message,seen,created_at
+1,1,attendance,"DBMS attendance is 73.47%, below the required 75%.",0,2026-11-27T08:00:00
+2,1,deadline,SQL Query Optimization Report is due on 30 Nov 2026.,0,2026-11-27T08:05:00
+3,1,conflict,Two exam notices show different DBMS examination dates. Please verify the latest official notice.,0,2026-11-27T08:10:00

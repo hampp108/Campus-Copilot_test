@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "CodeSprint 2026",
+    "date": "2026-12-05",
+    "venue": "Main Auditorium",
+    "category": "Tech",
+    "description": "A 6-hour student coding challenge with beginner and advanced tracks."
+  },
+  {
+    "id": 2,
+    "title": "Campus Cultural Evening",
+    "date": "2026-12-09",
+    "venue": "Open Air Theatre",
+    "category": "Cultural",
+    "description": "Music, dance and student performances."
+  },
+  {
+    "id": 3,
+    "title": "Inter-Department Football",
+    "date": "2026-12-13",
+    "venue": "College Sports Ground",
+    "category": "Sports",
+    "description": "Knockout football tournament for department teams."
+  },
+  {
+    "id": 4,
+    "title": "AI Project Showcase",
+    "date": "2026-12-18",
+    "venue": "Innovation Lab",
+    "category": "Tech",
+    "description": "Student demonstrations of AI and software projects."
+  }
+]

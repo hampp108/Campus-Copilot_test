@@ -1,0 +1,6 @@
+id,name,doc_type,pages,chunks,uploaded_at,processing_status,source_filename
+1,Attendance_Policy.pdf,Policy,1,1,2026-11-27,text_extracted_chunks_created_embeddings_pending,Attendance_Policy.pdf
+2,Exam_Timetable_Official.pdf,Notice,1,1,2026-11-27,text_extracted_chunks_created_embeddings_pending,Exam_Timetable_Official.pdf
+3,Exam_Timetable_Revised.pdf,Notice,1,1,2026-11-27,text_extracted_chunks_created_embeddings_pending,Exam_Timetable_Revised.pdf
+4,Assignment_Notice_01.pdf,Notice,1,1,2026-11-27,text_extracted_chunks_created_embeddings_pending,Assignment_Notice_01.pdf
+5,Campus_Events_December.pdf,Event,1,1,2026-11-27,text_extracted_chunks_created_embeddings_pending,Campus_Events_December.pdf

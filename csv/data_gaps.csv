@@ -1,0 +1,6 @@
+area,severity,current_state,required_action
+Attendance history,high,Only subject-level attended/total aggregates exist.,Import one row per class meeting into attendance_records; do not infer dates.
+Authentication,high,Plaintext demo password removed; password_hash is null.,Implement registration/login and hash passwords with Argon2id or bcrypt; seed a secure credential separately.
+Exam schedule,high,DBMS initial date 10 Dec is superseded by revised notice EX-118 for 12 Dec. Two other dates are supported by EX-101; two sample exam rows have no timetable evidence.,Use notice provenance and require admin verification for unverified exam rows.
+RAG embeddings,high,"Text chunks are generated, embeddings are pending.",Generate embeddings in backend and store vectors in a vector database; cite document and page.
+Production data,high,All records and documents are fictional demonstration data.,Replace with authorized real institutional data before production.

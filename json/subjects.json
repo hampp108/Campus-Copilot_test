@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "code": "CS501",
+    "name": "Database Management Systems",
+    "color": "#6366f1"
+  },
+  {
+    "id": 2,
+    "code": "CS502",
+    "name": "Operating Systems",
+    "color": "#06b6d4"
+  },
+  {
+    "id": 3,
+    "code": "CS503",
+    "name": "Computer Networks",
+    "color": "#f59e0b"
+  },
+  {
+    "id": 4,
+    "code": "CS504",
+    "name": "Software Engineering",
+    "color": "#10b981"
+  },
+  {
+    "id": 5,
+    "code": "MA501",
+    "name": "Engineering Mathematics",
+    "color": "#ec4899"
+  }
+]

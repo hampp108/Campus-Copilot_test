@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "document_id": 1,
+    "document_name": "Attendance_Policy.pdf",
+    "chunk_index": 1,
+    "page_number": 1,
+    "text": "Student Attendance Policy – Academic Year 2026–27\nMinimum attendance\nStudents must maintain at least 75% attendance in each course to be eligible for the end-semester\nexamination.\nShortage of attendance\nStudents below 75% should meet their class coordinator. Medical or other leave is not automatically counted\nas attended classes.\nExample\nA student with 72 attended classes out of 98 has 73.47% attendance and is below the required threshold.",
+    "source_type": "pdf",
+    "embedding_status": "pending"
+  },
+  {
+    "id": 2,
+    "document_id": 2,
+    "document_name": "Exam_Timetable_Official.pdf",
+    "chunk_index": 1,
+    "page_number": 1,
+    "text": "End-Semester Examination Timetable – Notice EX-101\nDBMS (CS501)\n10 December 2026, 10:00 AM to 1:00 PM, Hall A\nOperating Systems (CS502)\n16 December 2026, 10:00 AM to 1:00 PM, Hall A\nComputer Networks (CS503)\n19 December 2026, 2:00 PM to 5:00 PM, Hall B\nNotice status\nThis is the initial examination timetable published on 20 November 2026.",
+    "source_type": "pdf",
+    "embedding_status": "pending"
+  },
+  {
+    "id": 3,
+    "document_id": 3,
+    "document_name": "Exam_Timetable_Revised.pdf",
+    "chunk_index": 1,
+    "page_number": 1,
+    "text": "Revised Examination Notice – Notice EX-118\nRevision\nThe DBMS (CS501) examination has been rescheduled.\nDBMS (CS501)\n12 December 2026, 10:00 AM to 1:00 PM, Hall A\nOther examinations\nAll other examination dates remain unchanged unless a separate notice is published.\nNotice status\nThis revised notice was published on 25 November 2026. Students should follow the latest official circular.",
+    "source_type": "pdf",
+    "embedding_status": "pending"
+  },
+  {
+    "id": 4,
+    "document_id": 4,
+    "document_name": "Assignment_Notice_01.pdf",
+    "chunk_index": 1,
+    "page_number": 1,
+    "text": "Department of Computer Science – Assignment Schedule\nDBMS\nSQL Query Optimization Report – due 30 November 2026. Submit a PDF report with query plans and a short\nanalysis.\nOperating Systems\nProcess Scheduling Worksheet – due 2 December 2026. Solve all questions and show calculations.\nComputer Networks\nTCP/IP Packet Analysis – due 8 December 2026. Include packet captures or labelled diagrams.\nSoftware Engineering\nSoftware Requirements Document – due 12 December 2026. Include functional and non-functional\nrequirements.",
+    "source_type": "pdf",
+    "embedding_status": "pending"
+  },
+  {
+    "id": 5,
+    "document_id": 5,
+    "document_name": "Campus_Events_December.pdf",
+    "chunk_index": 1,
+    "page_number": 1,
+    "text": "December 2026 Campus Events\nCodeSprint 2026\n5 December 2026, Main Auditorium. Category: Tech. Registration opens at 9:00 AM.\nCampus Cultural Evening\n9 December 2026, Open Air Theatre. Category: Cultural.\nInter-Department Football\n13 December 2026, College Sports Ground. Category: Sports.\nAI Project Showcase\n18 December 2026, Innovation Lab. Category: Tech.",
+    "source_type": "pdf",
+    "embedding_status": "pending"
+  }
+]

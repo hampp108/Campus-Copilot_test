@@ -1,0 +1,3 @@
+id,user_id,role,content,sources_json,agent,feedback,created_at
+1,1,user,What is the minimum attendance required?,[],academics,,2026-11-27T09:00:00
+2,1,assistant,The minimum attendance requirement is 75%.,"[{""file"":""Attendance_Policy.pdf"",""page"":1}]",academics,,2026-11-27T09:00:02

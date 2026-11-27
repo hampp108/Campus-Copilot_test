@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Attendance_Policy.pdf",
+    "doc_type": "Policy",
+    "pages": 1,
+    "chunks": 1,
+    "uploaded_at": "2026-11-27",
+    "processing_status": "text_extracted_chunks_created_embeddings_pending",
+    "source_filename": "Attendance_Policy.pdf"
+  },
+  {
+    "id": 2,
+    "name": "Exam_Timetable_Official.pdf",
+    "doc_type": "Notice",
+    "pages": 1,
+    "chunks": 1,
+    "uploaded_at": "2026-11-27",
+    "processing_status": "text_extracted_chunks_created_embeddings_pending",
+    "source_filename": "Exam_Timetable_Official.pdf"
+  },
+  {
+    "id": 3,
+    "name": "Exam_Timetable_Revised.pdf",
+    "doc_type": "Notice",
+    "pages": 1,
+    "chunks": 1,
+    "uploaded_at": "2026-11-27",
+    "processing_status": "text_extracted_chunks_created_embeddings_pending",
+    "source_filename": "Exam_Timetable_Revised.pdf"
+  },
+  {
+    "id": 4,
+    "name": "Assignment_Notice_01.pdf",
+    "doc_type": "Notice",
+    "pages": 1,
+    "chunks": 1,
+    "uploaded_at": "2026-11-27",
+    "processing_status": "text_extracted_chunks_created_embeddings_pending",
+    "source_filename": "Assignment_Notice_01.pdf"
+  },
+  {
+    "id": 5,
+    "name": "Campus_Events_December.pdf",
+    "doc_type": "Event",
+    "pages": 1,
+    "chunks": 1,
+    "uploaded_at": "2026-11-27",
+    "processing_status": "text_extracted_chunks_created_embeddings_pending",
+    "source_filename": "Campus_Events_December.pdf"
+  }
+]

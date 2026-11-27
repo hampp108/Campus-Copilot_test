@@ -1,0 +1,48 @@
+id,document_id,document_name,chunk_index,page_number,text,source_type,embedding_status
+1,1,Attendance_Policy.pdf,1,1,"Student Attendance Policy – Academic Year 2026–27
+Minimum attendance
+Students must maintain at least 75% attendance in each course to be eligible for the end-semester
+examination.
+Shortage of attendance
+Students below 75% should meet their class coordinator. Medical or other leave is not automatically counted
+as attended classes.
+Example
+A student with 72 attended classes out of 98 has 73.47% attendance and is below the required threshold.",pdf,pending
+2,2,Exam_Timetable_Official.pdf,1,1,"End-Semester Examination Timetable – Notice EX-101
+DBMS (CS501)
+10 December 2026, 10:00 AM to 1:00 PM, Hall A
+Operating Systems (CS502)
+16 December 2026, 10:00 AM to 1:00 PM, Hall A
+Computer Networks (CS503)
+19 December 2026, 2:00 PM to 5:00 PM, Hall B
+Notice status
+This is the initial examination timetable published on 20 November 2026.",pdf,pending
+3,3,Exam_Timetable_Revised.pdf,1,1,"Revised Examination Notice – Notice EX-118
+Revision
+The DBMS (CS501) examination has been rescheduled.
+DBMS (CS501)
+12 December 2026, 10:00 AM to 1:00 PM, Hall A
+Other examinations
+All other examination dates remain unchanged unless a separate notice is published.
+Notice status
+This revised notice was published on 25 November 2026. Students should follow the latest official circular.",pdf,pending
+4,4,Assignment_Notice_01.pdf,1,1,"Department of Computer Science – Assignment Schedule
+DBMS
+SQL Query Optimization Report – due 30 November 2026. Submit a PDF report with query plans and a short
+analysis.
+Operating Systems
+Process Scheduling Worksheet – due 2 December 2026. Solve all questions and show calculations.
+Computer Networks
+TCP/IP Packet Analysis – due 8 December 2026. Include packet captures or labelled diagrams.
+Software Engineering
+Software Requirements Document – due 12 December 2026. Include functional and non-functional
+requirements.",pdf,pending
+5,5,Campus_Events_December.pdf,1,1,"December 2026 Campus Events
+CodeSprint 2026
+5 December 2026, Main Auditorium. Category: Tech. Registration opens at 9:00 AM.
+Campus Cultural Evening
+9 December 2026, Open Air Theatre. Category: Cultural.
+Inter-Department Football
+13 December 2026, College Sports Ground. Category: Sports.
+AI Project Showcase
+18 December 2026, Innovation Lab. Category: Tech.",pdf,pending

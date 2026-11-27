@@ -1,0 +1,7 @@
+{
+  "backend": "Campus Copilot",
+  "retrieval": "ChromaDB persistent vector database",
+  "embedding_model": "all-MiniLM-L6-v2 via Sentence Transformers",
+  "structured_database": "SQLite",
+  "note": "Source files were inspected and Python syntax was checked. Full runtime test requires installing requirements and downloading the embedding model on the target Mac."
+}

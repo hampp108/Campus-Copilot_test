@@ -1,0 +1,64 @@
+[
+  {
+    "notice_id": "EX-101",
+    "document_id": 2,
+    "document_name": "Exam_Timetable_Official.pdf",
+    "published_at": "2026-11-20",
+    "notice_type": "initial_exam_timetable",
+    "status": "partially_superseded",
+    "exams": [
+      {
+        "subject_code": "CS501",
+        "subject_name": "Database Management Systems",
+        "exam_date": "2026-12-10",
+        "start_time": "10:00",
+        "end_time": "13:00",
+        "venue": "Hall A",
+        "status": "superseded_by_EX-118"
+      },
+      {
+        "subject_code": "CS502",
+        "subject_name": "Operating Systems",
+        "exam_date": "2026-12-16",
+        "start_time": "10:00",
+        "end_time": "13:00",
+        "venue": "Hall A",
+        "status": "current_unless_newer_notice"
+      },
+      {
+        "subject_code": "CS503",
+        "subject_name": "Computer Networks",
+        "exam_date": "2026-12-19",
+        "start_time": "14:00",
+        "end_time": "17:00",
+        "venue": "Hall B",
+        "status": "current_unless_newer_notice"
+      }
+    ]
+  },
+  {
+    "notice_id": "EX-118",
+    "document_id": 3,
+    "document_name": "Exam_Timetable_Revised.pdf",
+    "published_at": "2026-11-25",
+    "notice_type": "revised_exam_notice",
+    "status": "current_for_DBMS_revision",
+    "exams": [
+      {
+        "subject_code": "CS501",
+        "subject_name": "Database Management Systems",
+        "exam_date": "2026-12-12",
+        "start_time": "10:00",
+        "end_time": "13:00",
+        "venue": "Hall A",
+        "status": "current"
+      }
+    ],
+    "supersedes": [
+      {
+        "notice_id": "EX-101",
+        "subject_code": "CS501"
+      }
+    ]
+  }
+]

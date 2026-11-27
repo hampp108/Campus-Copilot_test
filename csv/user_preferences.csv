@@ -1,0 +1,2 @@
+user_id,timezone,reminder_enabled,preferred_reminder_channel
+1,Asia/Kolkata,True,in_app

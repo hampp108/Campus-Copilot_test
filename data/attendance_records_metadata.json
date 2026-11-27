@@ -1,0 +1,16 @@
+{
+  "status": "aggregate_only",
+  "explanation": "attendance.json contains attended/total aggregates. The source package does not provide per-class dates/statuses, so attendance_records is intentionally empty until real records are imported.",
+  "required_fields": [
+    "id",
+    "user_id",
+    "subject_id",
+    "class_date",
+    "status"
+  ],
+  "allowed_statuses": [
+    "present",
+    "absent",
+    "excused"
+  ]
+}

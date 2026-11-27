@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "username": "student1",
+    "name": "Riya Sharma",
+    "branch": "Computer Science",
+    "semester": 5,
+    "attendance_threshold": 75,
+    "password_hash": null,
+    "account_status": "setup_required",
+    "auth_note": "Set a real password through the backend registration flow; never store plaintext passwords."
+  }
+]
